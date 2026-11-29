@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T00:47:14Z",
-  "lastSuccessfulCheck": "2026-11-29T00:47:14Z",
+  "checkedAt": "2026-11-29T16:28:19Z",
+  "lastSuccessfulCheck": "2026-11-29T16:28:19Z",
   "sources": [
     {
       "id": "voa-kmr",
@@ -12,7 +12,7 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-11-29T00:47:14Z"
+      "lastSuccessfulCheck": "2026-11-29T16:28:19Z"
     },
     {
       "id": "voa-ckb",
@@ -23,10 +23,22 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-11-29T00:47:14Z"
+      "lastSuccessfulCheck": "2026-11-29T16:28:19Z"
     }
   ],
   "items": [
+    {
+      "id": "voa-ckb-8229148",
+      "url": "https://www.dengiamerika.com/a/8229148.html",
+      "title": "ڕاوێژکاری ئاسایشی نیشتمانی عێراق جەخت لە پاراستنی سنوورەکانی ئێران لەلایەن عێراق و هەرێمی کوردستانەوە...",
+      "publishedAt": "2026-11-29T15:33:13Z",
+      "sourceId": "voa-ckb",
+      "language": "ckb",
+      "topics": [
+        "politics"
+      ],
+      "author": "دەنگی ئەمەریکا"
+    },
     {
       "id": "voa-kmr-8228943",
       "url": "https://www.dengeamerika.com/a/yeni-parti-turkey-peace-process/8228943.html",
