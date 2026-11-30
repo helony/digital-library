@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T01:35:52Z",
-  "lastSuccessfulCheck": "2026-11-30T01:35:52Z",
+  "checkedAt": "2026-11-30T20:28:45Z",
+  "lastSuccessfulCheck": "2026-11-30T20:28:45Z",
   "sources": [
     {
       "id": "voa-kmr",
@@ -12,7 +12,7 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-11-30T01:35:52Z"
+      "lastSuccessfulCheck": "2026-11-30T20:28:45Z"
     },
     {
       "id": "voa-ckb",
@@ -23,10 +23,22 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-11-30T01:35:52Z"
+      "lastSuccessfulCheck": "2026-11-30T20:28:45Z"
     }
   ],
   "items": [
+    {
+      "id": "voa-kmr-8229587",
+      "url": "https://www.dengeamerika.com/a/iraq-kurdistan-usa-barrack-oil/8229587.html",
+      "title": "Çav li Civîna Sêşemê ye ji bo Çareserkirina Nakokiyên Bexda û Hewlêrê",
+      "publishedAt": "2026-11-30T19:56:31Z",
+      "sourceId": "voa-kmr",
+      "language": "kmr",
+      "topics": [
+        "politics"
+      ],
+      "author": "Semîra Elî Mendî"
+    },
     {
       "id": "voa-kmr-8229199",
       "url": "https://www.dengeamerika.com/a/iraq-iran-kurdistan-border/8229199.html",
@@ -621,18 +633,6 @@
         "affairs"
       ],
       "author": "Dengê Amerîka"
-    },
-    {
-      "id": "voa-kmr-8208880",
-      "url": "https://www.dengeamerika.com/a/kurd-amerika-nashville/8208880.html",
-      "title": "Nashville, 50 Saliya Hatina Kurdan bo Amerîkayê bi Daxuyanîyek Fermî Naskir",
-      "publishedAt": "2026-10-07T21:34:05Z",
-      "sourceId": "voa-kmr",
-      "language": "kmr",
-      "topics": [
-        "culture"
-      ],
-      "author": "Necîb Balayî"
     },
     {
       "id": "voa-ckb-8206334",
