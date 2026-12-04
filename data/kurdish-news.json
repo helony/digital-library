@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T09:22:07Z",
-  "lastSuccessfulCheck": "2026-12-03T09:22:07Z",
+  "checkedAt": "2026-12-04T09:59:08Z",
+  "lastSuccessfulCheck": "2026-12-04T09:59:08Z",
   "sources": [
     {
       "id": "voa-kmr",
@@ -12,7 +12,7 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-03T09:22:07Z"
+      "lastSuccessfulCheck": "2026-12-04T09:59:08Z"
     },
     {
       "id": "voa-ckb",
@@ -23,10 +23,23 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-03T09:22:07Z"
+      "lastSuccessfulCheck": "2026-12-04T09:59:08Z"
     }
   ],
   "items": [
+    {
+      "id": "voa-kmr-8230860",
+      "url": "https://www.dengeamerika.com/a/iraq-baghdad-kurdistan-usa/8230860.html",
+      "title": "Hewlêr û Bexda: Lihevkirinên Destpêkê Metirsîyên Kurdan Dibin û Pirsên Siberojê Dixin Rê",
+      "publishedAt": "2026-12-03T19:34:25Z",
+      "sourceId": "voa-kmr",
+      "language": "kmr",
+      "topics": [
+        "politics",
+        "people"
+      ],
+      "author": "Semîra Elî Mendî"
+    },
     {
       "id": "voa-kmr-8229587",
       "url": "https://www.dengeamerika.com/a/iraq-kurdistan-usa-barrack-oil/8229587.html",
@@ -621,18 +634,6 @@
         "culture"
       ],
       "author": "سنور کەریم"
-    },
-    {
-      "id": "voa-kmr-8209096",
-      "url": "https://www.dengeamerika.com/a/turkey-iraq-ybs-kurds/8209096.html",
-      "title": "Tirkîye Jibo Radestkîrîna Bingeha Başîkê-Zilîkan, Bi Çekdanîna YBŞ ve Girê Dide",
-      "publishedAt": "2026-10-08T17:00:51Z",
-      "sourceId": "voa-kmr",
-      "language": "kmr",
-      "topics": [
-        "affairs"
-      ],
-      "author": "Dengê Amerîka"
     },
     {
       "id": "voa-ckb-8206334",
