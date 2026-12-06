@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T01:09:54Z",
-  "lastSuccessfulCheck": "2026-12-06T01:09:54Z",
+  "checkedAt": "2026-12-06T16:33:29Z",
+  "lastSuccessfulCheck": "2026-12-06T16:33:29Z",
   "sources": [
     {
       "id": "voa-kmr",
@@ -12,7 +12,7 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-06T01:09:54Z"
+      "lastSuccessfulCheck": "2026-12-06T16:33:29Z"
     },
     {
       "id": "voa-ckb",
@@ -23,10 +23,23 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-06T01:09:54Z"
+      "lastSuccessfulCheck": "2026-12-06T16:33:29Z"
     }
   ],
   "items": [
+    {
+      "id": "voa-kmr-8231709",
+      "url": "https://www.dengeamerika.com/a/hebendi-kurd/8231709.html",
+      "title": "Kurd Çawa li Avakirina HEVBENDÎ'yê Dinêrin?",
+      "publishedAt": "2026-12-06T15:09:37Z",
+      "sourceId": "voa-kmr",
+      "language": "kmr",
+      "topics": [
+        "politics",
+        "people"
+      ],
+      "author": "Eyyûp Demîr"
+    },
     {
       "id": "voa-kmr-8231538",
       "url": "https://www.dengeamerika.com/a/turkey-minister-education/8231538.html",
@@ -598,18 +611,6 @@
         "politics"
       ],
       "author": "Dengê Amerîka"
-    },
-    {
-      "id": "voa-kmr-8211923",
-      "url": "https://www.dengeamerika.com/a/usa-iraq-iran/8211923.html",
-      "title": "Wezareta Derve ya Amerîkayê bo VOA Kurdî: Îran bi Mîlîşayên Îraqî Gefê li Serweriya Îraqê Dike",
-      "publishedAt": "2026-10-16T14:24:28Z",
-      "sourceId": "voa-kmr",
-      "language": "kmr",
-      "topics": [
-        "politics"
-      ],
-      "author": "Semîra Elî Mendî"
     },
     {
       "id": "voa-ckb-8210542",
