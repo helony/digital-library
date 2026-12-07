@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T16:33:29Z",
-  "lastSuccessfulCheck": "2026-12-06T16:33:29Z",
+  "checkedAt": "2026-12-07T01:27:36Z",
+  "lastSuccessfulCheck": "2026-12-07T01:27:36Z",
   "sources": [
     {
       "id": "voa-kmr",
@@ -12,7 +12,7 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-06T16:33:29Z"
+      "lastSuccessfulCheck": "2026-12-07T01:27:36Z"
     },
     {
       "id": "voa-ckb",
@@ -23,10 +23,22 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-06T16:33:29Z"
+      "lastSuccessfulCheck": "2026-12-07T01:27:36Z"
     }
   ],
   "items": [
+    {
+      "id": "voa-ckb-8231783",
+      "url": "https://www.dengiamerika.com/a/8231783.html",
+      "title": "پەیوەندییەکانی هەولێر و بەغدا و ئاسایشی وزە بەشێک دەبن لە دیداری بارزانی و ماکرۆن",
+      "publishedAt": "2026-12-06T20:14:47Z",
+      "sourceId": "voa-ckb",
+      "language": "ckb",
+      "topics": [
+        "politics"
+      ],
+      "author": "سەمیرە عەلی مەندی"
+    },
     {
       "id": "voa-kmr-8231709",
       "url": "https://www.dengeamerika.com/a/hebendi-kurd/8231709.html",
