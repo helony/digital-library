@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T00:46:10Z",
+  "checkedAt": "2026-12-12T23:19:42Z",
   "lastSuccessfulCheck": "2026-12-12T00:46:10Z",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "license": "VOA-produced material",
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
-      "status": "ok",
+      "status": "partial",
       "lastSuccessfulCheck": "2026-12-12T00:46:10Z"
     },
     {
@@ -23,10 +23,58 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-12T00:46:10Z"
+      "lastSuccessfulCheck": "2026-12-12T23:19:42Z"
     }
   ],
   "items": [
+    {
+      "id": "voa-kmr-8234288",
+      "url": "https://www.dengeamerika.com/a/national-dialogue-second-meeting-baghdad/8234288.html",
+      "title": "Karbidestên Herêma Kurdistan û Hikûmeta Federal Dîsa li Bexdayê Kom Bûn",
+      "publishedAt": "2026-12-12T17:49:22Z",
+      "sourceId": "voa-kmr",
+      "language": "kmr",
+      "topics": [
+        "politics"
+      ],
+      "author": "Dengê Amerîka"
+    },
+    {
+      "id": "voa-kmr-8234276",
+      "url": "https://www.dengeamerika.com/a/barzani-barrack-meeting/8234276.html",
+      "title": "Mesrûr Barzanî û Barrack li Bexdayê Kom Dibin",
+      "publishedAt": "2026-12-12T16:47:47Z",
+      "sourceId": "voa-kmr",
+      "language": "kmr",
+      "topics": [
+        "politics"
+      ],
+      "author": "Dengê Amerîka"
+    },
+    {
+      "id": "voa-kmr-8234234",
+      "url": "https://www.dengeamerika.com/a/dem-party-parvin-buldan/8234234.html",
+      "title": "Buldan: DEM Partî bo Tevgera Komarî ya Demokratîk Xwe Amade Dike",
+      "publishedAt": "2026-12-12T13:41:00Z",
+      "sourceId": "voa-kmr",
+      "language": "kmr",
+      "topics": [
+        "politics"
+      ],
+      "author": "Dengê Amerîka"
+    },
+    {
+      "id": "voa-kmr-8234227",
+      "url": "https://www.dengeamerika.com/a/suli-protest-police/8234227.html",
+      "title": "Asayîşa Silêmanîyê Rê li ber Xwepêşandanekê Girt",
+      "publishedAt": "2026-12-12T13:09:29Z",
+      "sourceId": "voa-kmr",
+      "language": "kmr",
+      "topics": [
+        "people"
+      ],
+      "author": "Dengê Amerîka"
+    },
     {
       "id": "voa-ckb-8234038",
       "url": "https://www.dengiamerika.com/a/8234038.html",
@@ -622,54 +670,6 @@
         "geography"
       ],
       "author": "دیار جەمال"
-    },
-    {
-      "id": "voa-kmr-8220047",
-      "url": "https://www.dengeamerika.com/a/amedspor-galatasaray/8220047.html",
-      "title": "Amedspor li Hember Galatasaray Têk Çû",
-      "publishedAt": "2026-11-07T18:21:31Z",
-      "sourceId": "voa-kmr",
-      "language": "kmr",
-      "topics": [
-        "affairs"
-      ],
-      "author": "Dengê Amerîka"
-    },
-    {
-      "id": "voa-kmr-8220031",
-      "url": "https://www.dengeamerika.com/a/usa-kurds-iraq-/8220031.html",
-      "title": "Amerîka Helwesta Xwe li ser Alozîyên Siyasî yên Herêma Kurdistanê Diyar Dike",
-      "publishedAt": "2026-11-07T16:59:52Z",
-      "sourceId": "voa-kmr",
-      "language": "kmr",
-      "topics": [
-        "politics"
-      ],
-      "author": "Dengê Amerîka"
-    },
-    {
-      "id": "voa-kmr-8220001",
-      "url": "https://www.dengeamerika.com/a/turkey-sick-prisoner-dies/8220001.html",
-      "title": "Girtîyekî Kurd li Nexweşxaneyeke Enqerê Jiyana Xwe ji Dest Da",
-      "publishedAt": "2026-11-07T14:21:07Z",
-      "sourceId": "voa-kmr",
-      "language": "kmr",
-      "topics": [
-        "people"
-      ],
-      "author": "Dengê Amerîka"
-    },
-    {
-      "id": "voa-kmr-8219632",
-      "url": "https://www.dengeamerika.com/a/amedspor-galatasary-game/8219632.html",
-      "title": "Sibe Maça Amedspor û Galatasaray li Stenbolê ye",
-      "publishedAt": "2026-11-06T12:53:58Z",
-      "sourceId": "voa-kmr",
-      "language": "kmr",
-      "topics": [
-        "affairs"
-      ],
-      "author": "Dengê Amerîka"
     },
     {
       "id": "voa-ckb-8210542",
