@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T23:19:42Z",
+  "checkedAt": "2026-12-13T23:03:50Z",
   "lastSuccessfulCheck": "2026-12-12T00:46:10Z",
   "sources": [
     {
@@ -23,10 +23,22 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-12T23:19:42Z"
+      "lastSuccessfulCheck": "2026-12-13T23:03:50Z"
     }
   ],
   "items": [
+    {
+      "id": "voa-kmr-8234461",
+      "url": "https://www.dengeamerika.com/a/kurd-tirkiye/8234461.html",
+      "title": "Komxebata Ciwanan li Stenbolê Derbarê Pirsa Aştiyê û Guhertina Civakê",
+      "publishedAt": "2026-12-13T15:06:28Z",
+      "sourceId": "voa-kmr",
+      "language": "kmr",
+      "topics": [
+        "people"
+      ],
+      "author": "Eyyûp Demîr"
+    },
     {
       "id": "voa-kmr-8234288",
       "url": "https://www.dengeamerika.com/a/national-dialogue-second-meeting-baghdad/8234288.html",
@@ -633,18 +645,6 @@
         "politics"
       ],
       "author": "Dengê Amerîka"
-    },
-    {
-      "id": "voa-kmr-8221055",
-      "url": "https://www.dengeamerika.com/a/usa-iraq-kurdistan-krg-barrack/8221055.html",
-      "title": "Hêzên Siyasî Peyama Washingtonê ji bo Herêma Kurdistanê Çawa Şîrove Dikin?",
-      "publishedAt": "2026-11-10T18:56:40Z",
-      "sourceId": "voa-kmr",
-      "language": "kmr",
-      "topics": [
-        "politics"
-      ],
-      "author": "Semîra Elî Mendî"
     },
     {
       "id": "voa-ckb-8220493",
