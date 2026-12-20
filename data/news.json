@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T22:29:34Z",
-  "lastSuccessfulCheck": "2026-12-19T22:29:34Z",
+  "checkedAt": "2026-12-20T13:43:14Z",
+  "lastSuccessfulCheck": "2026-12-20T13:43:14Z",
   "sources": [
     {
       "id": "global-voices",
@@ -11,7 +11,7 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "policyUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-19T22:29:34Z"
+      "lastSuccessfulCheck": "2026-12-20T13:43:14Z"
     }
   ],
   "items": [
