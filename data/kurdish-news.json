@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T22:44:22Z",
+  "checkedAt": "2026-12-21T17:08:28Z",
   "lastSuccessfulCheck": "2026-12-12T00:46:10Z",
   "sources": [
     {
@@ -23,7 +23,7 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-20T22:44:22Z"
+      "lastSuccessfulCheck": "2026-12-21T17:08:28Z"
     }
   ],
   "items": [
@@ -742,18 +742,6 @@
         "politics"
       ],
       "author": "مەریوان حەمە"
-    },
-    {
-      "id": "voa-ckb-8202797",
-      "url": "https://www.dengiamerika.com/a/8202797.html",
-      "title": "وتەبێژی یەکێتی فڕۆکەوانی و گشتیاری هەرێمی کوردستان: هیچ نووسراوێک نەگەشتووە بۆ ڕاگرتنی گەشتە...",
-      "publishedAt": "2026-09-22T13:53:14Z",
-      "sourceId": "voa-ckb",
-      "language": "ckb",
-      "topics": [
-        "geography"
-      ],
-      "author": "دیار جەمال"
     }
   ]
 }
