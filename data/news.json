@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T23:44:00Z",
+  "checkedAt": "2026-12-25T15:06:31Z",
   "lastSuccessfulCheck": "2026-12-24T23:44:00Z",
   "sources": [
     {
@@ -10,7 +10,7 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "policyUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
-      "status": "ok",
+      "status": "partial",
       "lastSuccessfulCheck": "2026-12-24T23:44:00Z"
     }
   ],
