@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T23:31:39Z",
-  "lastSuccessfulCheck": "2026-12-24T23:44:00Z",
+  "checkedAt": "2026-12-26T14:24:58Z",
+  "lastSuccessfulCheck": "2026-12-26T14:24:58Z",
   "sources": [
     {
       "id": "global-voices",
@@ -10,8 +10,8 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "policyUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
-      "status": "partial",
-      "lastSuccessfulCheck": "2026-12-24T23:44:00Z"
+      "status": "ok",
+      "lastSuccessfulCheck": "2026-12-26T14:24:58Z"
     }
   ],
   "items": [
