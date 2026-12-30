@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T00:56:30Z",
+  "checkedAt": "2026-12-30T15:32:42Z",
   "lastSuccessfulCheck": "2026-12-12T00:46:10Z",
   "sources": [
     {
@@ -23,10 +23,23 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-30T00:56:30Z"
+      "lastSuccessfulCheck": "2026-12-30T15:32:42Z"
     }
   ],
   "items": [
+    {
+      "id": "voa-kmr-8241798",
+      "url": "https://www.dengeamerika.com/a/iraq-kurdistan-border-airport/8241798.html",
+      "title": "Bexda Rêveberiya Balafirgehên Hewlêr û Silêmaniyê Werdigire",
+      "publishedAt": "2026-12-30T15:15:08Z",
+      "sourceId": "voa-kmr",
+      "language": "kmr",
+      "topics": [
+        "politics",
+        "people"
+      ],
+      "author": "Semîra Elî Mendî"
+    },
     {
       "id": "voa-ckb-8238147",
       "url": "https://www.dengiamerika.com/a/8238147.html",
@@ -654,18 +667,6 @@
       "topics": [
         "culture",
         "people",
-        "affairs"
-      ],
-      "author": "Dengê Amerîka"
-    },
-    {
-      "id": "voa-kmr-8223279",
-      "url": "https://www.dengeamerika.com/a/turkey-league-disicpline/8223279.html",
-      "title": "Federasyona Futbolê li Tirkîyê Derheqê Maça Amedspor û Galatasaray Biryarên Dîsîplînê Radigihîne",
-      "publishedAt": "2026-11-13T12:35:12Z",
-      "sourceId": "voa-kmr",
-      "language": "kmr",
-      "topics": [
         "affairs"
       ],
       "author": "Dengê Amerîka"
