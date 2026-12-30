@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T15:55:55Z",
+  "checkedAt": "2026-12-30T00:56:30Z",
   "lastSuccessfulCheck": "2026-12-12T00:46:10Z",
   "sources": [
     {
@@ -23,7 +23,7 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-29T15:55:55Z"
+      "lastSuccessfulCheck": "2026-12-30T00:56:30Z"
     }
   ],
   "items": [
@@ -730,18 +730,6 @@
         "culture"
       ],
       "author": "سنور کەریم"
-    },
-    {
-      "id": "voa-ckb-8206334",
-      "url": "https://www.dengiamerika.com/a/8206334.html",
-      "title": "سیناتۆرێک: پێویستە ئەمەریکا بەردەوام بێت لە هاوکاریی و پشتگیریی پێشمەرگە",
-      "publishedAt": "2026-09-30T19:23:46Z",
-      "sourceId": "voa-ckb",
-      "language": "ckb",
-      "topics": [
-        "politics"
-      ],
-      "author": "مەریوان حەمە"
     }
   ]
 }
