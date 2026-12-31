@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T00:37:32Z",
+  "checkedAt": "2026-12-31T15:40:40Z",
   "lastSuccessfulCheck": "2026-12-12T00:46:10Z",
   "sources": [
     {
@@ -23,10 +23,24 @@
       "licenseUrl": "https://www.voanews.com/p/5338.html",
       "policyUrl": "https://www.voanews.com/p/5338.html",
       "status": "ok",
-      "lastSuccessfulCheck": "2026-12-31T00:37:32Z"
+      "lastSuccessfulCheck": "2026-12-31T15:40:40Z"
     }
   ],
   "items": [
+    {
+      "id": "voa-kmr-8242194",
+      "url": "https://www.dengeamerika.com/a/ziman-kurdi/8242194.html",
+      "title": "Amed: Ji 150 Hezar Xwendekarên ku Dikarin Kurdî Hilbijêrin, Tenê 20 Hezaran Daxwaz Kirine",
+      "publishedAt": "2026-12-31T12:02:22Z",
+      "sourceId": "voa-kmr",
+      "language": "kmr",
+      "topics": [
+        "politics",
+        "people",
+        "affairs"
+      ],
+      "author": "Omer Baran"
+    },
     {
       "id": "voa-kmr-8241798",
       "url": "https://www.dengeamerika.com/a/iraq-kurdistan-border-airport/8241798.html",
@@ -656,20 +670,6 @@
         "people"
       ],
       "author": "ئەمجەد کوردۆ"
-    },
-    {
-      "id": "voa-kmr-8223305",
-      "url": "https://www.dengeamerika.com/a/turkey-kurdish-language-ed/8223305.html",
-      "title": "Wezareta Perwerdeyê ya Tirkîyê: Niha 153 Mamosteyên Zimanê Kurdî yên Dewletê Hene",
-      "publishedAt": "2026-11-13T13:53:14Z",
-      "sourceId": "voa-kmr",
-      "language": "kmr",
-      "topics": [
-        "culture",
-        "people",
-        "affairs"
-      ],
-      "author": "Dengê Amerîka"
     },
     {
       "id": "voa-ckb-8220493",
